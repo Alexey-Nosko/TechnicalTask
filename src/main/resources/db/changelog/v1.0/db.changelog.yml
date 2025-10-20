@@ -1,0 +1,27 @@
+databaseChangeLog:
+  - include:
+      file: address.sql
+      relativeToChangelogFile: true
+  - include:
+      file: contacts.sql
+      relativeToChangelogFile: true
+  - include:
+      file: arrivalTime.sql
+      relativeToChangelogFile: true
+  - include:
+      file: amenities.sql
+      relativeToChangelogFile: true
+  - include:
+      file: hotel.sql
+      relativeToChangelogFile: true
+  - include:
+      file: hotel_amenities.sql
+      relativeToChangelogFile: true
+
+  - changeSet:
+      id: v1.0
+      author: Alexey Nosko
+      logicalFilePath: v1.0/db.changelog.yml
+      changes:
+        - tagDatabase:
+            tag: v1.0
